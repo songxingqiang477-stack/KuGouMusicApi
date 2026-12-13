@@ -2,7 +2,7 @@ FROM node:lts-alpine
 
 RUN apk add --no-cache tini
 
-RUN corepack enable
+RUN npm install -g pnpm@latest
 
 ENV NODE_ENV=production
 
